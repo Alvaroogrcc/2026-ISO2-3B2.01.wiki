@@ -12,5 +12,5 @@ Quién es quién y quién coordina.
 
 ## Coordinación
 
-- **Coordinador/a:**
+- **Coordinador/a:** Álvaro García Cámara
 - **Herramientas de trabajo:** VS Code + OpenCode.

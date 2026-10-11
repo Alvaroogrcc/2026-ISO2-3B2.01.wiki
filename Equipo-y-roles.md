@@ -6,12 +6,12 @@ Quién es quién y quién coordina.
 
 | Nombre | Rol | Responsabilidades |
 | --- | --- | --- |
-| Marcelino Izquierdo Molina | [Rol 1] | [Responsabilidades 1] |
-| Víctor Bravo Rojo | [Rol 2] | [Responsabilidades 2] |
-| Álvaro García Cámara | Coordinador | Coordinar |
-| Raúl Arroyo Cañadas | [Rol 4] | [Responsabilidades 4] |
-| Juan Zopeque Ginés | [Rol 5] | [Responsabilidades 5] |
-| Abraham Escalona Seco de Herrera | [Rol 6] | [Responsabilidades 6] |
+| Marcelino Izquierdo Molina | Analista de requisitos | Coordinar el analisis y gestión de requisitos y casos de uso |
+| Víctor Bravo Rojo | Arquitecto o diseñador de interfaces | Coordinar la arquitectura base y el desarrollo de interfaces |
+| Álvaro García Cámara | Coordinador | Coordinación de la documentación y comunicación con el profesorado |
+| Raúl Arroyo Cañadas | Responsable de calidad y pruebas | Coordinar la ejecución de pruebas y encargado de la calidad del software|
+| Juan Zopeque Ginés | Responsable de IA| Gestionar los distintos agentes elegidos por el equipo durante todo el desarrollo del software |
+| Abraham Escalona Seco de Herrera | Responsable de gestión de configuración | Coordinación del soporte del software y la documentación en el repositorio |
 
 ## Coordinación
 

@@ -16,4 +16,5 @@ Quién es quién y quién coordina.
 ## Coordinación
 
 - **Coordinador/a:** Álvaro García Cámara
-- **Herramientas de trabajo:** VS Code + OpenCode.
+- **Herramientas de trabajo:** VS Code + OpenCode | Visual Paradigm + Claude Coud.
+

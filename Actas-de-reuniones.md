@@ -7,7 +7,7 @@ Una por reunión, con decisiones y compromisos.
 | Fecha | Acta | Temas | Decisiones | Compromisos |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
-|  |  |  |  |  |
+| 11/10/2026 | 1 | Toma de contacto | Asignación de roles, IA y planificación |  |
 ## Plantilla de acta
 
 ```

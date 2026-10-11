@@ -7,7 +7,7 @@ Una por reunión, con decisiones y compromisos.
 | Fecha | Acta | Temas | Decisiones | Compromisos |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
-| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
 ## Plantilla de acta
 
 ```

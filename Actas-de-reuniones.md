@@ -11,7 +11,7 @@ Una por reunión, con decisiones y compromisos.
 ## Plantilla de acta
 
 ```
-## Acta · <fecha>
+## Acta · <11/10/2026>
 
 Asistentes: 
 Temas tratados:

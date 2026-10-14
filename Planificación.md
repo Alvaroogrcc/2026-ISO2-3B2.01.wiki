@@ -12,15 +12,16 @@ Fases, iteraciones, costes, fechas y versiones.
 
 | Concepto | Importe | Notas |
 | --- | --- | --- |
-| Agente (VS Code + OpenCode) | 0 € | Ya disponible |
-|  |  |  |
+| Agente (OpenCode + Copilot) | 0 € ~60€ | Ya disponible |
+| Visual Paradigm | 15$/mes/persona ~90€ | Licencias |
+||||
 
 ## Fechas clave
 
 | Hito | Fecha |
 | --- | --- |
 | 1-Planificación completa | 13/11/2026 |
-|     |     |
+| 2-Entrega final | 15/12/2026 |
 
 ## Versiones
 

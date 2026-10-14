@@ -19,7 +19,8 @@ Fases, iteraciones, costes, fechas y versiones.
 
 | Hito | Fecha |
 | --- | --- |
-|  |  |
+| 1-Planificación completa | 13/11/2026 |
+|     |     |
 
 ## Versiones
 

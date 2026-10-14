@@ -6,14 +6,14 @@ RF, actores, casos de uso y diagramas.
 
 | Actor | Descripción |
 | --- | --- |
-| Pacientes | Usuario que accede a la aplicación para recibir atención por un médico |
-| Médico | Usuario que accede a la aplicación a dar servicio a usuarios pacientes |
-| Personal Administrativo | Usuario que administra los eventos |
-| Administradores del Sistema | Usuario que administra el sistema |
-| SSO corporativo | Usuario que administra el sistema |
-| Historia Clínica Electrónica (HCE) | Usuario que administra el sistema |
-| Sistema de Gestión de Pacientes y Admisión | Usuario que administra el sistema |
-| Plataforma RIS/PACS | Usuario que administra el sistema |
+| Paciente | Usuario que accede al sistema para gestionar sus citas, recibir notificaciones, consultar su historial y acceder a la información de sus pruebas y seguimiento. |
+| Médico | Profesional sanitario que prescribe pruebas diagnósticas, programa seguimientos, consulta agendas, realiza informes y accede a imágenes clínicas y estadísticas. |
+| Personal Administrativo / Admisión | Usuario responsable de la admisión y gestión de datos de pacientes, asignación y reprogramación de citas, organización de agendas diarias y control de listas de espera. |
+| Administrador del Sistema | Usuario encargado de la configuración global de la plataforma (parámetros, protocolos, horarios), gestión de roles, permisos, auditoría de accesos y supervisión general. |
+| SSO Corporativo | Sistema externo de autenticación centralizada que valida la identidad de los usuarios y gestiona el inicio de sesión único en la plataforma. |
+| Historia Clínica Electrónica (HCE) | Sistema externo hospitalario con el que se intercambia información clínica del paciente (antecedentes, solicitudes e informes) mediante estándares sanitarios (HL7/FHIR). |
+| Sistema de Gestión de Pacientes y Admisión | Sistema externo central que sincroniza los datos demográficos, altas, bajas e información administrativa de los pacientes del centro o servicio de salud. |
+| Plataforma RIS/PACS | Sistema externo especializado de radiología y archivo/comunicación de imágenes médicas que almacena y sirve los estudios e imágenes diagnósticas en estándar DICOM. |
 
 ## Requisitos funcionales (RF)
 

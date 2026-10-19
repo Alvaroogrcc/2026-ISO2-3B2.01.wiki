@@ -6,7 +6,7 @@ Fases, iteraciones, costes, fechas y versiones.
 
 | Iteración | Objetivo | Inicio | Fin | Estado | Acta |
 | --- | --- | --- | --- | --- | --- |
-| It. 0 | Puesta en marcha | - | - | Completada | [Acta 1]() |
+| It. 0 | Puesta en marcha | - | - | Completada | [Acta 1](Actas-de-reuniones) |
 
 ## Costes
 

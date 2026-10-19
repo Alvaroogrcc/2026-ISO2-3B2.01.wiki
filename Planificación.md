@@ -6,7 +6,7 @@ Fases, iteraciones, costes, fechas y versiones.
 
 | Iteración | Objetivo | Inicio | Fin | Estado | Acta |
 | --- | --- | --- | --- | --- | --- |
-| It. 0 | Puesta en marcha | - | - | Completada | [Acta 1](https://pruebasaluuclm.sharepoint.com/:v:/r/sites/LabIso/Documentos%20compartidos/General/Recordings/Reuni%C3%B3n%201%20-%20Toma%20de%20contacto.mp4?d=wdc7a3c3a328a46f8a97c44f71c274e0d&csf=1&web=1&e=jxTwaa) |
+| It. 0 | Puesta en marcha | - | - | Completada | [Acta 1]() |
 
 ## Costes
 

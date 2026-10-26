@@ -49,9 +49,9 @@ RF, actores, casos de uso y diagramas.
 
 ## Casos de uso
 
-| ID | Nombre | Actor | Descripción |
-| --- | --- | --- | --- |
-| UC-01 |  |  |  | 
+| ID | Nombre | Actor | Descripción | Tiempo |
+| --- | --- | --- | --- | --- |
+| UC-01 |  |  |  |  |
 
 ## Diagramas
 

@@ -3,8 +3,8 @@
 Fases, iteraciones, costes, fechas y versiones.
 
 ## Grupos
-Grupo 1 - Raúl, Abraham, Marcelino
-Grupo 2 - Juan, Álvaro, Víctor
+Grupo 1 - Raúl, Abraham, Marcelino.
+Grupo 2 - Juan, Álvaro, Víctor.
 
 ## Fases e iteraciones
 

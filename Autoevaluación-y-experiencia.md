@@ -1,7 +1,3 @@
-# Autoevaluación y experiencia
-
-Obligatoria según el enunciado, una por persona.
-
 ## Plantilla de autoevaluación
 
 ```

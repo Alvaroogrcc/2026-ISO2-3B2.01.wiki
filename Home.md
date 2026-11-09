@@ -1,7 +1,3 @@
-# Inicio
-
-Guía de lectura de la wiki: qué hay y dónde.
-
 ## Índice
 
 | Página | Qué va dentro |

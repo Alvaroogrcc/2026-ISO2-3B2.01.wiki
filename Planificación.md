@@ -62,7 +62,7 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 ---
 
-## Tabla General 
+## Tabla General Con Agentes de IA
 
 | Fase | Inicio | Elaboración | Construcción | Construcción2 | Transición | Totales |
 |---|---|---|---|---|---|---|

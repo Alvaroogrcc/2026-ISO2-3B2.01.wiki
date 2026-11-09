@@ -1,7 +1,3 @@
-# Requisitos y casos de uso
-
-RF, actores, casos de uso y diagramas.
-
 ## Actores
 
 | Actor | Descripción |

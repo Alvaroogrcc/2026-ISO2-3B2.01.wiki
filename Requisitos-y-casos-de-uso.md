@@ -42,13 +42,3 @@
 | ID | Descripción | Prioridad |
 | --- | --- | --- |
 | RNF-01 |  |  |
-
-## Casos de uso
-
-| ID | Nombre | Actor | Descripción | Tiempo |
-| --- | --- | --- | --- | --- |
-| UC-01 |  |  |  |  |
-
-## Diagramas
-
-<!-- Añadir diagramas de casos de uso -->

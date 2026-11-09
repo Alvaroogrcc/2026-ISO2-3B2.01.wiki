@@ -7,6 +7,7 @@ Todas las decisiones se documentan en el archivo [`DECISIONS.md`](https://github
 | ID | Título | Fecha | Estado |
 | --- | --- | --- | --- |
 | D-001 | Agente para implementar | 05/10 | Aceptada |
+| D-002 | Esfuerzos casos de uso | 08/11 | Aceptada |
 
 ## Plantilla de decisión
 

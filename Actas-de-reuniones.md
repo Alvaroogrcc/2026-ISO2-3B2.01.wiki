@@ -1,7 +1,3 @@
-# Actas de reuniones
-
-Una por reunión, con decisiones y compromisos.
-
 ## Índice de actas
 
 | Fecha | Acta | Asistentes | Temas | Decisiones | Enlace |

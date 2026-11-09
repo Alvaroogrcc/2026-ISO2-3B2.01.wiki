@@ -140,8 +140,8 @@ Grupo 2 - Juan, Álvaro, Víctor.
 |---|---|---|
 | Horas | 1.080 | 1.744 (+61 %) |
 | Coste | 27.000 € (+≈60 € licencias) | 43.600 € |
-| Días laborables desde el 9/11 | 22 | 37 |
-| Fin del proyecto | 9/12 | ≈ 29/12 (sin contar festivos; ≈ 31/12 con el 8 y el 25 de diciembre) |
+| Días laborables | 22 | 37 |
+| Fin del proyecto | 9/12 | ≈ 29/12 |
 
 ---
 

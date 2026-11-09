@@ -69,7 +69,7 @@ Grupo 2 - Juan, Álvaro, Víctor.
 | Iteración | it0 | it1 | it2 + it3 | itN | |
 | Coste | 1000 | 12000 | 12000 | 2000 | 27.000 € (+≈60 € licencias) |
 | Esfuerzo | 40 | 480 | 480 | 80 | 1.080 h |
-| Agenda (día fin) | 5 | 20 | 25 | 27 | 27 días |
+| Agenda (día fin) | 5 | 15 | 25 | 27 | 27 días |
 
 ---
 

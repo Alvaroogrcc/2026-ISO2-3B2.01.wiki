@@ -20,7 +20,7 @@
 |  |  |  |
 
 
-# Planificación
+## Planificación
 
 Fases, iteraciones, costes, fechas y versiones.
 

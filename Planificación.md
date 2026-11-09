@@ -73,9 +73,9 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 ---
 
-## Planificación Sin Agentes de IA
+# Planificación Sin Agentes de IA
 
-### Iteración 1 — Base (Sin Agentes de IA)
+## Iteración 1 — Base 
 
 | Equipo | Persona | r | a | d | i | p | Total |
 |---|---|---|---|---|---|---|---|
@@ -91,7 +91,7 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 ---
 
-### Iteración 2 — Altos (Sin Agentes de IA)
+## Iteración 2 — Altos 
 
 | Equipo | Persona | r | a | d | i | p | Total |
 |---|---|---|---|---|---|---|---|
@@ -107,7 +107,7 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 ---
 
-### Iteración 3 — Medios + Bajos (Sin Agentes de IA)
+## Iteración 3 — Medios + Bajos 
 
 | Equipo | Persona | r | a | d | i | p | Total |
 |---|---|---|---|---|---|---|---|
@@ -123,7 +123,7 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 ---
 
-### Tabla General Sin Agentes de IA
+## Tabla General
 
 | Fase | Inicio | Elaboración | Construcción | Construcción2 | Transición | Totales |
 |---|---|---|---|---|---|---|
@@ -134,7 +134,7 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 ---
 
-### Comparativa Con Agentes vs Sin Agentes de IA
+## Comparativa Con Agentes vs Sin Agentes de IA
 
 | Concepto | Con agentes | Sin agentes |
 |---|---|---|

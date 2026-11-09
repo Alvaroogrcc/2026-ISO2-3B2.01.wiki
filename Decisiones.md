@@ -1,5 +1,3 @@
-# Decisiones
-
 Enlace a nuestro [DECISIONS.md](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md).
 
 ## Registro de decisiones

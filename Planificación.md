@@ -70,7 +70,7 @@ Grupo 2 - Juan, Álvaro, Víctor.
 | | **Subtotal** | **6** | **8** | **14** | **56** | **36** | **120** |
 | | **TOTAL it3** | **12** | **16** | **28** | **112** | **72** | **240** |
 
-### Tabla General Con Agentes de IA
+### Tabla General
 
 | Fase | Inicio | Elaboración | Construcción | Construcción  | Transición | Totales |
 |---|---|---|---|---|---|---|

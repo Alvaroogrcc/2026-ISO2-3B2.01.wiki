@@ -64,7 +64,7 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 ## Tabla General Con Agentes de IA
 
-| Fase | Inicio | Elaboración | Construcción | Construcción2 | Transición | Totales |
+| Fase | Inicio | Elaboración | Construcción | Transición | Totales |
 |---|---|---|---|---|---|---|
 | Iteración | it0 | it1 | it2 | it3 | itN | |
 | Coste | 1000 | 12000 | 6000 | 6000 | 2000 | 27.000 € (+≈60 € licencias) |

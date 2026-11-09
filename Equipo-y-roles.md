@@ -1,9 +1,5 @@
 # Equipo y roles
 
-Quién es quién y quién coordina.
-
-## Miembros
-
 | Nombre | Rol | Responsabilidades |
 | --- | --- | --- |
 | Marcelino Izquierdo Molina | Analista de requisitos | Coordinar el analisis y gestión de requisitos y casos de uso |

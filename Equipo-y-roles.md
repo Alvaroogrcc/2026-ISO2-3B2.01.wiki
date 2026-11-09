@@ -13,7 +13,3 @@ Quién es quién y quién coordina.
 | Juan Zopeque Ginés | Responsable de IA| Gestionar los distintos agentes elegidos por el equipo durante todo el desarrollo del software |
 | Abraham Escalona Seco de Herrera | Responsable de gestión de configuración | Coordinación del soporte del software y la documentación en el repositorio |
 
-## Coordinación
-
-- **Coordinador/a:** Álvaro García Cámara
-

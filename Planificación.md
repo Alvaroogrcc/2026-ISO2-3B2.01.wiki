@@ -20,9 +20,35 @@
 |  |  |  |
 
 
-## Planificación
+## Planificación Con Agentes - Con Calidad (La que vamos a usar)
+### Casos de uso
+> Esto es una copia de la pestaña issues, lo hemos duplicado para mantenerlo y poder pasarla al word de la entrega
 
-Fases, iteraciones, costes, fechas y versiones.
+| CU | Caso de uso | Personas | Prioridad | Total (h) | R (h) | A (h) | D (h) | I (h) | T (h) |
+|----|-------------|----------|-----------|-----------|-------|-------|-------|-------|-------|
+| CU-01 | Consultar/gestionar citas | Juan, Álvaro, Víctor | prioritaria | 72 | 7 | 11 | 14 | 29 | 11 |
+| CU-02 | Notificaciones y recordatorios | Raúl, Abraham, Marcelino | alta | 36 | 4 | 5 | 5 | 16 | 6 |
+| CU-03 | Historial de pruebas | Raúl, Abraham, Marcelino | media | 24 | 2 | 4 | 4 | 10 | 4 |
+| CU-04 | Incidencias y encuestas | Juan, Álvaro, Víctor | baja | 27 | 3 | 4 | 5 | 11 | 4 |
+| CU-05 | Información de seguimiento | Raúl, Abraham, Marcelino | alta | 30 | 3 | 5 | 6 | 12 | 4 |
+| CU-06 | Prescribir pruebas | Raúl, Abraham, Marcelino | prioritaria | 84 | 8 | 13 | 13 | 37 | 13 |
+| CU-07 | Programar seguimiento | Juan, Álvaro, Víctor | alta | 42 | 4 | 6 | 6 | 19 | 7 |
+| CU-08 | Estado solicitudes/agendas | Raúl, Abraham, Marcelino | media | 27 | 3 | 4 | 5 | 11 | 4 |
+| CU-09 | Informes clínicos e imágenes | Raúl, Abraham, Marcelino | prioritaria | 96 | 9 | 14 | 14 | 45 | 14 |
+| CU-10 | Registrar realización | Juan, Álvaro, Víctor | alta | 48 | 5 | 7 | 7 | 21 | 8 |
+| CU-11 | Estadísticas del médico | Juan, Álvaro, Víctor | baja | 24 | 2 | 3 | 5 | 10 | 4 |
+| CU-12 | Gestionar pacientes | Raúl, Abraham, Marcelino | prioritaria | 60 | 6 | 9 | 9 | 27 | 9 |
+| CU-13 | Gestionar citas | Juan, Álvaro, Víctor | prioritaria | 84 | 8 | 13 | 12 | 38 | 13 |
+| CU-14 | Configurar agendas | Juan, Álvaro, Víctor | media | 30 | 3 | 5 | 5 | 12 | 5 |
+| CU-15 | Gestionar listas de espera | Raúl, Abraham, Marcelino | alta | 54 | 5 | 8 | 8 | 25 | 8 |
+| CU-16 | Informes operativos | Raúl, Abraham, Marcelino | baja | 36 | 4 | 5 | 6 | 15 | 6 |
+| CU-17 | Configurar parámetros maestros | Juan, Álvaro, Víctor | prioritaria | 36 | 4 | 5 | 5 | 16 | 6 |
+| CU-18 | Usuarios, roles y permisos | Juan, Álvaro, Víctor | prioritaria | 48 | 5 | 8 | 6 | 21 | 8 |
+| CU-19 | Auditoría de accesos | Juan, Álvaro, Víctor | alta | 30 | 3 | 5 | 4 | 13 | 5 |
+| CU-20 | Integración hospitalaria | Juan, Álvaro, Víctor | media | 39 | 4 | 6 | 6 | 17 | 6 |
+| CU-21 | Estadísticas globales | Raúl, Abraham, Marcelino | baja | 33 | 3 | 5 | 6 | 14 | 5 |
+
+Totales: **960 h** (Prioritarias 480 h · Altas 240 h · Medias/bajas 240 h).
 
 Grupo 1 - Raúl, Abraham, Marcelino.
 
@@ -259,8 +285,8 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 ## Comparativa Con Agentes vs Sin Calidad vs Sin Calidad Ni Agentes
 
-| Concepto | Con agentes (con calidad) | Sin calidad | Sin calidad ni agentes |
-|---|---|---|---|---|
+| Concepto | Con agentes con calidad (Actual) | Sin calidad | Sin calidad ni agentes |
+| :--- | :---: | :---: | :---: |
 | Horas | 1.080 | 967 (−10 %) | 1.614 (+49 %) |
 | Coste | 27.000 € (+≈60 € licencias) | 24.175 € | 40.350 € |
 | Días laborables | 22 | 20 | 34 |

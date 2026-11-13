@@ -20,6 +20,7 @@
 |  |  |  |
 
 
+# Planificaciones
 ## Planificación Con Agentes - Con Calidad (La que vamos a usar)
 ### Casos de uso
 > Esto es una copia de la pestaña issues, lo hemos duplicado para mantenerlo y poder pasarla al word de la entrega

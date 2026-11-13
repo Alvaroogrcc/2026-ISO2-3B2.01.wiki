@@ -257,11 +257,11 @@ Grupo 2 - Juan, Álvaro, Víctor.
 | Esfuerzo | 40 | 743 | 378 | 373 | 80 | 1.614 h |
 | Agenda (día fin) | 5 | 21 | 29 | 37 | 39 | 39 días |
 
-## Comparativa Con Agentes vs Sin Agentes de IA
+## Comparativa Con Agentes vs Sin Calidad vs Sin Agentes de IA vs Sin Calidad Ni Agentes
 
-| Concepto | Con agentes | Sin agentes |
-|---|---|---|
-| Horas | 1.080 | 1.744 (+61 %) |
-| Coste | 27.000 € (+≈60 € licencias) | 43.600 € |
-| Días laborables | 22 | 37 |
-| Fin del proyecto | 8/12 | ≈ 29/12 |
+| Concepto | Con agentes (con calidad) | Sin calidad | Sin agentes (con calidad) | Sin calidad ni agentes |
+|---|---|---|---|---|
+| Horas | 1.080 | 967 (−10 %) | 1.744 (+61 %) | 1.614 (+49 %) |
+| Coste | 27.000 € (+≈60 € licencias) | 24.175 € | 43.600 € | 40.350 € |
+| Días laborables | 22 | 20 | 37 | 34 |
+| Fin del proyecto | 8/12 | ≈ 4/12 | ≈ 29/12 | ≈ 22/12 |

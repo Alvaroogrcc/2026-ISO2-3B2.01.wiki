@@ -51,9 +51,9 @@
 
 Totales: **960 h** (Prioritarias 480 h · Altas 240 h · Medias/bajas 240 h).
 
-Grupo 1 - Raúl, Abraham, Marcelino.
+> Grupo 1 - Raúl, Abraham, Marcelino.
 
-Grupo 2 - Juan, Álvaro, Víctor.
+> Grupo 2 - Juan, Álvaro, Víctor.
 
 ### Iteración 1 — Base
 
@@ -110,8 +110,11 @@ Grupo 2 - Juan, Álvaro, Víctor.
 ### Casos de uso — asignaciones, prioridad y desglose RADIT
 
 > Versión **sin calidad**: se restan los porcentajes de calidad del desglose RADIT.
+
 > Porcentajes: R −5 % · A −5 % · D −5 % · I −15 % · T −30 % (redondeo al entero).
+
 > Total: 960 h → 847 h (ahorro 113 h ≈ 11,8 %).
+
 > Prioridades: Prioritarias 418 h · Altas 214 h · Medias/bajas 215 h.
 
 | CU | Caso de uso | Personas | Prioridad | Total (h) | R (h) | A (h) | D (h) | I (h) | T (h) |
@@ -140,9 +143,10 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 Totales: **847 h** (Prioritarias 418 h · Altas 214 h · Medias/bajas 215 h).
 
-Grupo 1 - Raúl, Abraham, Marcelino.
 
-Grupo 2 - Juan, Álvaro, Víctor.
+> Grupo 1 - Raúl, Abraham, Marcelino.
+
+> Grupo 2 - Juan, Álvaro, Víctor.
 
 ### Iteración 1 — Base (Prioritarios)
 
@@ -199,8 +203,11 @@ Grupo 2 - Juan, Álvaro, Víctor.
 ### Casos de uso — asignaciones, prioridad y desglose RADIT
 
 > Versión **sin calidad ni agentes**: se resta la calidad y se elimina la ganancia de la IA en implementación y pruebas.
-> Porcentajes: R −5 % · A −5 % · D −5 % · I −15 % · T −30 % (calidad) · I +150 % · T +100 % (sin IA). Redondeo al entero.
+
+> Porcentajes:  I +150 % · T +100 % (sin IA). Redondeo.
+
 > Total: 960 h → 1494 h (+534 h ≈ +55,6 %).
+
 > Prioridades: Prioritarias 743 h · Altas 378 h · Medias/bajas 373 h.
 
 | CU | Caso de uso | Personas | Prioridad | Total (h) | R (h) | A (h) | D (h) | I (h) | T (h) |
@@ -229,9 +236,9 @@ Grupo 2 - Juan, Álvaro, Víctor.
 
 Totales: **1494 h** (Prioritarias 743 h · Altas 378 h · Medias/bajas 373 h).
 
-Grupo 1 - Raúl, Abraham, Marcelino.
+> Grupo 1 - Raúl, Abraham, Marcelino.
 
-Grupo 2 - Juan, Álvaro, Víctor.
+> Grupo 2 - Juan, Álvaro, Víctor.
 
 ### Iteración 1 — Base (Prioritarios)
 

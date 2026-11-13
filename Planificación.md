@@ -80,8 +80,38 @@ Grupo 2 - Juan, Álvaro, Víctor.
 | Agenda (día fin) | 5 | 15 | 20 | 25 | 27 | 27 días |
 
 ## Planificación Sin Calidad
+### Casos de uso — asignaciones, prioridad y desglose RADIT
 
-Variante sin calidad: R −5 % · A −5 % · D −5 % · I −15 % · T −30 %. Total casos de uso: 847 h.
+> Versión **sin calidad**: se restan los porcentajes de calidad del desglose RADIT.
+> Porcentajes: R −5 % · A −5 % · D −5 % · I −15 % · T −30 % (redondeo al entero).
+> Total: 960 h → 847 h (ahorro 113 h ≈ 11,8 %).
+> Prioridades: Prioritarias 418 h · Altas 214 h · Medias/bajas 215 h.
+
+| CU | Caso de uso | Personas | Prioridad | Total (h) | R (h) | A (h) | D (h) | I (h) | T (h) |
+|----|-------------|----------|-----------|-----------|-------|-------|-------|-------|-------|
+| CU-01 | Consultar/gestionar citas | Juan, Álvaro, Víctor | prioritaria | 63 | 7 | 10 | 13 | 25 | 8 |
+| CU-02 | Notificaciones y recordatorios | Raúl, Abraham, Marcelino | alta | 32 | 4 | 5 | 5 | 14 | 4 |
+| CU-03 | Historial de pruebas | Raúl, Abraham, Marcelino | media | 22 | 2 | 4 | 4 | 9 | 3 |
+| CU-04 | Incidencias y encuestas | Juan, Álvaro, Víctor | baja | 24 | 3 | 4 | 5 | 9 | 3 |
+| CU-05 | Información de seguimiento | Raúl, Abraham, Marcelino | alta | 27 | 3 | 5 | 6 | 10 | 3 |
+| CU-06 | Prescribir pruebas | Raúl, Abraham, Marcelino | prioritaria | 72 | 8 | 12 | 12 | 31 | 9 |
+| CU-07 | Programar seguimiento | Juan, Álvaro, Víctor | alta | 37 | 4 | 6 | 6 | 16 | 5 |
+| CU-08 | Estado solicitudes/agendas | Raúl, Abraham, Marcelino | media | 24 | 3 | 4 | 5 | 9 | 3 |
+| CU-09 | Informes clínicos e imágenes | Raúl, Abraham, Marcelino | prioritaria | 83 | 9 | 13 | 13 | 38 | 10 |
+| CU-10 | Registrar realización | Juan, Álvaro, Víctor | alta | 43 | 5 | 7 | 7 | 18 | 6 |
+| CU-11 | Estadísticas del médico | Juan, Álvaro, Víctor | baja | 22 | 2 | 3 | 5 | 9 | 3 |
+| CU-12 | Gestionar pacientes | Raúl, Abraham, Marcelino | prioritaria | 53 | 6 | 9 | 9 | 23 | 6 |
+| CU-13 | Gestionar citas | Juan, Álvaro, Víctor | prioritaria | 72 | 8 | 12 | 11 | 32 | 9 |
+| CU-14 | Configurar agendas | Juan, Álvaro, Víctor | media | 27 | 3 | 5 | 5 | 10 | 4 |
+| CU-15 | Gestionar listas de espera | Raúl, Abraham, Marcelino | alta | 48 | 5 | 8 | 8 | 21 | 6 |
+| CU-16 | Informes operativos | Raúl, Abraham, Marcelino | baja | 32 | 4 | 5 | 6 | 13 | 4 |
+| CU-17 | Configurar parámetros maestros | Juan, Álvaro, Víctor | prioritaria | 32 | 4 | 5 | 5 | 14 | 4 |
+| CU-18 | Usuarios, roles y permisos | Juan, Álvaro, Víctor | prioritaria | 43 | 5 | 8 | 6 | 18 | 6 |
+| CU-19 | Auditoría de accesos | Juan, Álvaro, Víctor | alta | 27 | 3 | 5 | 4 | 11 | 4 |
+| CU-20 | Integración hospitalaria | Juan, Álvaro, Víctor | media | 34 | 4 | 6 | 6 | 14 | 4 |
+| CU-21 | Estadísticas globales | Raúl, Abraham, Marcelino | baja | 30 | 3 | 5 | 6 | 12 | 4 |
+
+Totales: **847 h** (Prioritarias 418 h · Altas 214 h · Medias/bajas 215 h).
 
 Grupo 1 - Raúl, Abraham, Marcelino.
 
@@ -138,62 +168,39 @@ Grupo 2 - Juan, Álvaro, Víctor.
 | Esfuerzo | 40 | 418 | 214 | 215 | 80 | 967 h |
 | Agenda (día fin) | 5 | 14 | 19 | 24 | 26 | 26 días |
 
-## Planificación Sin Agentes de IA
-
-### Iteración 1 — Base 
-
-| Equipo | Persona | r | a | d | i | p | Total |
-|---|---|---|---|---|---|---|---|
-| 🔵 G1 | Raúl | 20 | 22 | 18 | 46 | 12 | 118 |
-| 🔵 G1 | Abraham | 12 | 18 | 20 | 48 | 20 | 118 |
-| 🔵 G1 | Marcelino | 14 | 14 | 16 | 46 | 28 | 118 |
-| | **Subtotal** | **46** | **54** | **54** | **140** | **60** | **354** |
-| 🟢 G2 | Juan | 20 | 22 | 18 | 46 | 12 | 118 |
-| 🟢 G2 | Álvaro | 12 | 18 | 20 | 48 | 20 | 118 |
-| 🟢 G2 | Víctor | 14 | 14 | 16 | 46 | 28 | 118 |
-| | **Subtotal** | **46** | **54** | **54** | **140** | **60** | **354** |
-| | **TOTAL it1** | **92** | **108** | **108** | **280** | **120** | **708** |
-
-### Iteración 2 — Altos 
-
-| Equipo | Persona | r | a | d | i | p | Total |
-|---|---|---|---|---|---|---|---|
-| 🔵 G1 | Raúl | 4 | 6 | 8 | 39 | 16 | 73 |
-| 🔵 G1 | Abraham | 4 | 4 | 8 | 41 | 16 | 73 |
-| 🔵 G1 | Marcelino | 2 | 4 | 6 | 40 | 20 | 72 |
-| | **Subtotal** | **10** | **14** | **22** | **120** | **52** | **218** |
-| 🟢 G2 | Juan | 4 | 6 | 8 | 39 | 16 | 73 |
-| 🟢 G2 | Álvaro | 4 | 4 | 8 | 41 | 16 | 73 |
-| 🟢 G2 | Víctor | 2 | 4 | 6 | 40 | 20 | 72 |
-| | **Subtotal** | **10** | **14** | **22** | **120** | **52** | **218** |
-| | **TOTAL it2** | **20** | **28** | **44** | **240** | **104** | **436** |
-
-### Iteración 3 — Medios + Bajos 
-
-| Equipo | Persona | r | a | d | i | p | Total |
-|---|---|---|---|---|---|---|---|
-| 🔵 G1 | Raúl | 2 | 4 | 4 | 46 | 24 | 80 |
-| 🔵 G1 | Abraham | 2 | 2 | 6 | 46 | 24 | 80 |
-| 🔵 G1 | Marcelino | 2 | 2 | 4 | 48 | 24 | 80 |
-| | **Subtotal** | **6** | **8** | **14** | **140** | **72** | **240** |
-| 🟢 G2 | Juan | 2 | 4 | 4 | 46 | 24 | 80 |
-| 🟢 G2 | Álvaro | 2 | 2 | 6 | 46 | 24 | 80 |
-| 🟢 G2 | Víctor | 2 | 2 | 4 | 48 | 24 | 80 |
-| | **Subtotal** | **6** | **8** | **14** | **140** | **72** | **240** |
-| | **TOTAL it3** | **12** | **16** | **28** | **280** | **144** | **480** |
-
-### Tabla General
-
-| Fase | Inicio | Elaboración | Construcción | Construcción | Transición | Totales |
-|---|---|---|---|---|---|---|
-| Iteración | it0 | it1 | it2 | it3 | itN | |
-| Coste | 1000 | 17700 | 10900 | 12000 | 2000 | 43.600 € |
-| Esfuerzo | 40 | 708 | 436 | 480 | 80 | 1.744 h |
-| Agenda (día fin) | 5 | 20 | 30 | 40 | 42 | 42 días |
-
 ## Planificación Sin Calidad Ni Agentes
+### Casos de uso — asignaciones, prioridad y desglose RADIT
 
-Variante sin calidad ni agentes: calidad (R −5 % · A −5 % · D −5 % · I −15 % · T −30 %) + sin IA (I +150 % · T +100 %). Total casos de uso: 1494 h.
+> Versión **sin calidad ni agentes**: se resta la calidad y se elimina la ganancia de la IA en implementación y pruebas.
+> Porcentajes: R −5 % · A −5 % · D −5 % · I −15 % · T −30 % (calidad) · I +150 % · T +100 % (sin IA). Redondeo al entero.
+> Total: 960 h → 1494 h (+534 h ≈ +55,6 %).
+> Prioridades: Prioritarias 743 h · Altas 378 h · Medias/bajas 373 h.
+
+| CU | Caso de uso | Personas | Prioridad | Total (h) | R (h) | A (h) | D (h) | I (h) | T (h) |
+|----|-------------|----------|-----------|-----------|-------|-------|-------|-------|-------|
+| CU-01 | Consultar/gestionar citas | Juan, Álvaro, Víctor | prioritaria | 109 | 7 | 10 | 13 | 63 | 16 |
+| CU-02 | Notificaciones y recordatorios | Raúl, Abraham, Marcelino | alta | 57 | 4 | 5 | 5 | 35 | 8 |
+| CU-03 | Historial de pruebas | Raúl, Abraham, Marcelino | media | 39 | 2 | 4 | 4 | 23 | 6 |
+| CU-04 | Incidencias y encuestas | Juan, Álvaro, Víctor | baja | 41 | 3 | 4 | 5 | 23 | 6 |
+| CU-05 | Información de seguimiento | Raúl, Abraham, Marcelino | alta | 45 | 3 | 5 | 6 | 25 | 6 |
+| CU-06 | Prescribir pruebas | Raúl, Abraham, Marcelino | prioritaria | 128 | 8 | 12 | 12 | 78 | 18 |
+| CU-07 | Programar seguimiento | Juan, Álvaro, Víctor | alta | 66 | 4 | 6 | 6 | 40 | 10 |
+| CU-08 | Estado solicitudes/agendas | Raúl, Abraham, Marcelino | media | 41 | 3 | 4 | 5 | 23 | 6 |
+| CU-09 | Informes clínicos e imágenes | Raúl, Abraham, Marcelino | prioritaria | 150 | 9 | 13 | 13 | 95 | 20 |
+| CU-10 | Registrar realización | Juan, Álvaro, Víctor | alta | 76 | 5 | 7 | 7 | 45 | 12 |
+| CU-11 | Estadísticas del médico | Juan, Álvaro, Víctor | baja | 39 | 2 | 3 | 5 | 23 | 6 |
+| CU-12 | Gestionar pacientes | Raúl, Abraham, Marcelino | prioritaria | 94 | 6 | 9 | 9 | 58 | 12 |
+| CU-13 | Gestionar citas | Juan, Álvaro, Víctor | prioritaria | 129 | 8 | 12 | 11 | 80 | 18 |
+| CU-14 | Configurar agendas | Juan, Álvaro, Víctor | media | 46 | 3 | 5 | 5 | 25 | 8 |
+| CU-15 | Gestionar listas de espera | Raúl, Abraham, Marcelino | alta | 86 | 5 | 8 | 8 | 53 | 12 |
+| CU-16 | Informes operativos | Raúl, Abraham, Marcelino | baja | 56 | 4 | 5 | 6 | 33 | 8 |
+| CU-17 | Configurar parámetros maestros | Juan, Álvaro, Víctor | prioritaria | 57 | 4 | 5 | 5 | 35 | 8 |
+| CU-18 | Usuarios, roles y permisos | Juan, Álvaro, Víctor | prioritaria | 76 | 5 | 8 | 6 | 45 | 12 |
+| CU-19 | Auditoría de accesos | Juan, Álvaro, Víctor | alta | 48 | 3 | 5 | 4 | 28 | 8 |
+| CU-20 | Integración hospitalaria | Juan, Álvaro, Víctor | media | 59 | 4 | 6 | 6 | 35 | 8 |
+| CU-21 | Estadísticas globales | Raúl, Abraham, Marcelino | baja | 52 | 3 | 5 | 6 | 30 | 8 |
+
+Totales: **1494 h** (Prioritarias 743 h · Altas 378 h · Medias/bajas 373 h).
 
 Grupo 1 - Raúl, Abraham, Marcelino.
 

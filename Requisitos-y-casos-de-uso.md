@@ -55,3 +55,5 @@
 | RP-06 | Proceso | Simplicidad arquitectónica | Se deberá evitar la sobreingeniería y la introducción de deuda técnica innecesaria durante el desarrollo. | — |
 | RP-07 | Proceso | Supervisión humana | Las decisiones finales y la responsabilidad sobre el desarrollo recaerán en el equipo, que deberá revisar y auditar el trabajo realizado por los agentes de IA. | — |
 | RP-08 | Proceso | Calidad del software | Se deberán identificar y derivar requisitos funcionales y no funcionales siguiendo ISO/IEC 25010, aplicando el enfoque Quality by Design y considerando el refactoring como parte del mantenimiento de la calidad. | — |
+
+> RP: Restricción de proyecto

@@ -37,6 +37,30 @@
 | RF-20 | El sistema debe integrarse con otros sistemas hospitalarios (SSO, HCE, admisión y RIS/PACS). | Media |
 | RF-21 | El sistema debe permitir al administrador generar estadísticas globales y reportes consolidados de uso del sistema. | Baja |
 
+| ID | Descripción | Prioridad | CDU asociado | Actor principal |
+| --- | --- | --- | --- | --- |
+| RF-01 | El sistema debe permitir al paciente consultar y gestionar sus citas programadas (confirmar asistencia, solicitar cambio o cancelar). | Prioritaria | CU-01 · Consultar y gestionar citas | Paciente |
+| RF-02 | El sistema debe enviar al paciente notificaciones y recordatorios automáticos sobre citas, preparación previa a pruebas y disponibilidad de nuevos informes. | Alta* | CU-02 · Notificaciones y recordatorios | Paciente |
+| RF-03 | El sistema debe permitir al paciente consultar su historial de pruebas diagnósticas realizadas. | Media | CU-03 · Historial de pruebas diagnósticas | Paciente |
+| RF-04 | El sistema debe permitir al paciente reportar incidencias del servicio y responder encuestas de satisfacción. | Baja | CU-04 · Incidencias y encuestas de satisfacción | Paciente |
+| RF-05 | El sistema debe permitir al paciente consultar información y recomendaciones sobre sus pruebas de seguimiento y revisiones periódicas programadas. | Alta | CU-05 · Información de seguimiento y revisiones | Paciente |
+| RF-06 | El sistema debe permitir al médico prescribir pruebas diagnósticas especificando indicación clínica, justificación y nivel de prioridad (urgente, preferente, ordinaria). | Prioritaria | CU-06 · Prescribir pruebas diagnósticas | Médico |
+| RF-07 | El sistema debe permitir al médico programar pruebas de seguimiento periódicas, generando automáticamente la necesidad de citas futuras. | Alta* | CU-07 · Programar pruebas de seguimiento | Médico |
+| RF-08 | El sistema debe permitir al médico consultar el estado de tramitación de sus solicitudes y la disponibilidad de agendas de realización. | Media* | CU-08 · Consultar estado de solicitudes y agendas | Médico |
+| RF-09 | El sistema debe permitir al médico crear, editar y consultar informes clínicos, así como acceder a las imágenes médicas asociadas a sus pacientes. | Prioritaria | CU-09 · Informes clínicos e imágenes médicas | Médico |
+| RF-10 | El sistema debe permitir al médico registrar la realización efectiva de la prueba y documentar cualquier incidencia durante el procedimiento. | Alta | CU-10 · Registrar realización de la prueba | Médico |
+| RF-11 | El sistema debe permitir al médico consultar estadísticas sobre sus solicitudes (tiempos de espera, uso de recursos y adherencia del paciente al seguimiento). | Baja | CU-11 · Estadísticas del médico | Médico |
+| RF-12 | El sistema debe permitir al personal administrativo gestionar el ciclo de vida de los pacientes en el sistema (alta, modificación y baja). | Prioritaria | CU-12 · Gestionar pacientes | Administrativo |
+| RF-13 | El sistema debe permitir al personal administrativo gestionar citas (asignación, reprogramación y cancelación) a partir de las pruebas solicitadas por los médicos. | Prioritaria | CU-13 · Gestionar citas | Administrativo |
+| RF-14 | El sistema debe permitir al personal administrativo configurar y gestionar las agendas de los médicos para cada día. | Media* | CU-14 · Configurar agendas médicas | Administrativo |
+| RF-15 | El sistema debe permitir al personal administrativo gestionar listas de espera, prioridades y asignación de huecos de agenda. | Alta | CU-15 · Gestionar listas de espera | Administrativo |
+| RF-16 | El sistema debe permitir al personal administrativo generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | Baja | CU-16 · Informes operativos | Administrativo |
+| RF-17 | El sistema debe permitir al administrador configurar parámetros maestros (tipos de prueba, protocolos, horarios, políticas de citación y prioridades). | Prioritaria | CU-17 · Configurar parámetros maestros | Administrador del sistema |
+| RF-18 | El sistema debe permitir al administrador gestionar usuarios, roles y permisos de acceso. | Prioritaria | CU-18 · Gestionar usuarios, roles y permisos | Administrador del sistema |
+| RF-19 | El sistema debe registrar pistas de auditoría de actividades y de accesos a datos clínicos. | Alta* | CU-19 · Auditoría de actividades y accesos | Administrador del sistema |
+| RF-20 | El sistema debe integrarse con otros sistemas hospitalarios (SSO, HCE, admisión y RIS/PACS). | Media | CU-20 · Integración con sistemas hospitalarios | Administrador del sistema |
+| RF-21 | El sistema debe permitir al administrador generar estadísticas globales y reportes consolidados de uso del sistema. | Baja | CU-21 · Estadísticas globales y reportes | Administrador del sistema |
+
 ## Requisitos no funcionales (RNF)
 
 | ID | Tipo | Requisito / Restricción | Descripción | Característica ISO 25010 |

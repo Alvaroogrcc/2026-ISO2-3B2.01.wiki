@@ -39,6 +39,19 @@
 
 ## Requisitos no funcionales (RNF)
 
-| ID | Descripción | Prioridad |
-| --- | --- | --- |
-| RNF-01 |  |  |
+| ID | Tipo | Requisito / Restricción | Descripción | Característica ISO 25010 |
+|---|---|---|---|---|
+| RNF-PRO-01 | Producto | Interoperabilidad | El sistema deberá permitir una integración fácil y progresiva con los sistemas corporativos existentes, incluyendo SSO, HCE, gestión de pacientes, admisión y RIS/PACS, mediante estándares como DICOM, HL7 y FHIR. | Compatibilidad |
+| RNF-PRO-02 | Producto | Multiplataforma | El sistema deberá disponer de una arquitectura cliente-servidor que permita el acceso desde diferentes plataformas: escritorio (Windows, Linux y Mac), dispositivos móviles (Android, iOS y iPadOS) y navegador web. Los visores de imágenes deberán ser compatibles con DICOM. | Portabilidad y compatibilidad |
+| RNF-PRO-03 | Producto | Modularidad | Los módulos del sistema deberán presentar una alta cohesión y un bajo acoplamiento, aplicando los principios SOLID, la programación orientada a interfaces y el patrón arquitectónico MVC. | Mantenibilidad |
+| RNF-PRO-04 | Producto | Desarrollo modular | El desarrollo deberá organizarse en componentes independientes, implementando un componente por iteración. Cada componente se gestionará como un módulo Maven dentro de un proyecto multimódulo. | Mantenibilidad |
+| RNF-PRO-05 | Producto | Versionado | Las versiones de los componentes deberán gestionarse mediante el estándar Semantic Versioning (SemVer). | Mantenibilidad |
+| RNF-PRO-06 | Producto | Guardarraíles arquitectónicos | La arquitectura deberá establecer reglas, límites y contratos explícitos que eviten decisiones arquitectónicas implícitas o arbitrarias por parte de los agentes de IA. | Mantenibilidad |
+| RP-01 | Proceso | Tecnologías de desarrollo | Se establece Java como tecnología preferente, utilizando Eclipse o Visual Studio Code como entorno de desarrollo y Visual Paradigm para el modelado. Los agentes y modelos de lenguaje son de libre elección. | — |
+| RP-02 | Proceso | Control de versiones | Se deberá utilizar Git Flow. No se permitirán commits directamente sobre la rama `main` y será obligatorio utilizar Pull Requests. | — |
+| RP-03 | Proceso | Trazabilidad | Cada compromiso derivado de una reunión deberá generar un issue utilizando la plantilla establecida. Se registrarán las horas de trabajo con y sin asistencia de agentes. | — |
+| RP-04 | Proceso | Gestión del proyecto | Se deberá mantener un tablero Kanban, una Wiki y coherencia entre la planificación, los issues y los commits. | — |
+| RP-05 | Proceso | Documentación | Las suposiciones razonadas deberán quedar documentadas en la memoria, la Wiki y el archivo `DECISIONS.md`. También se deberán mantener los archivos `PLAN.md` y `CONTEXT.md`. | — |
+| RP-06 | Proceso | Simplicidad arquitectónica | Se deberá evitar la sobreingeniería y la introducción de deuda técnica innecesaria durante el desarrollo. | — |
+| RP-07 | Proceso | Supervisión humana | Las decisiones finales y la responsabilidad sobre el desarrollo recaerán en el equipo, que deberá revisar y auditar el trabajo realizado por los agentes de IA. | — |
+| RP-08 | Proceso | Calidad del software | Se deberán identificar y derivar requisitos funcionales y no funcionales siguiendo ISO/IEC 25010, aplicando el enfoque Quality by Design y considerando el refactoring como parte del mantenimiento de la calidad. | — |

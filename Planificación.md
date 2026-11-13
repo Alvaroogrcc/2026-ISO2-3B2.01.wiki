@@ -299,4 +299,4 @@ Totales: **1494 h** (Prioritarias 743 h · Altas 378 h · Medias/bajas 373 h).
 | Coste | 27.000 € (+≈60 € licencias) | 24.175 € | 40.350 € |
 | Días laborables | 2+20 | 2+18 | 2+32 |
 | Fin del proyecto | 4/12 | ≈ 2/12 | ≈ 22/12 |
-> 2(dias de inicio fijos) + 20(Construcción)
+> 2 (dias de inicio fijos) + 20 (Construcción)

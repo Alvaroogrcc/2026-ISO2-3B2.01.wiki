@@ -17,7 +17,27 @@
 
 | Versión | Fecha | Cambios |
 | --- | --- | --- |
-|  |  |  |
+| **v0.1.0** | 23/11/2026 | It1: 7 CU prioritarios. La release publicada conserva `0.1.0-SNAPSHOT` en el padre y `1.0.0-SNAPSHOT` en los módulos; se corrige a versiones simples desde la siguiente release. |
+| **v0.2.0** | Prevista 27/11/2026 | It2: 6 CU altos. Padre `0.2.0`; módulos `1.13.0`. |
+| **v0.3.0** | Prevista 04/12/2026 | It3: 8 CU medios/bajos. Padre `0.3.0`; módulos `1.21.0`. |
+| **v1.0.0** | Prevista 15/12/2026 | ItN: cierre, integración y despliegue. Padre `1.0.0`; módulos `1.21.0`. |
+
+### Versiones por componente e iteración
+
+| Componente | It0 | It1 | It2 | It3 | ItN |
+| --- | --- | --- | --- | --- | --- |
+| `radiodiagnostico` (padre) | `0.1.0` | `0.1.0` | `0.2.0` | `0.3.0` | `1.0.0` |
+| `servidor` | `1.0.0` | `1.7.0` | `1.13.0` | `1.21.0` | `1.21.0` |
+| `cliente` | `1.0.0` | `1.7.0` | `1.13.0` | `1.21.0` | `1.21.0` |
+
+Reglas:
+
+- Se aplica **Semantic Versioning**.
+- Cada caso de uso que modifique un módulo sube **+1 versión menor (MINOR)** de ese módulo.
+- Las versiones son **simples**: no se usa `-SNAPSHOT` en ningún `pom`.
+- El `pom` padre representa la versión del producto y sube una MINOR al cerrar cada iteración/release.
+- En cada release, el `pom` padre y los módulos quedan con la versión publicada, sin `-SNAPSHOT`.
+- El detalle del reparto de versiones por CU está en la decisión **D-004** de [`DECISIONS.md`](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md).
 
 
 # Planificaciones

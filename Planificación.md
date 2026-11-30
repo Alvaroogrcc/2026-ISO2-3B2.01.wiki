@@ -18,8 +18,8 @@
 | Iteración | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release |
 | --- | --- | --- | --- | --- | --- | --- |
 | **It1** | CU-01, CU-06, CU-09, CU-12, CU-13, CU-17, CU-18 | 09/11/2026 | 20/11/2026 | 21/11/2026 | `1.7.0` (padre `0.1.0`) | `v0.1.0` (tag 23/11/2026) |
-| **It2** | CU-02, CU-05, CU-07, CU-10, CU-15, CU-19 | 23/11/2026 | 27/11/2026 | 30/11/2026 | `1.13.0` (padre `0.2.0`) | `v0.2.0` en revisión (PR #79); el tag `v.0.1.1` no sigue el formato |
-| **It3** | CU-03, CU-04, CU-08, CU-11, CU-14, CU-16, CU-20, CU-21 | 30/11/2026 | 04/12/2026 | Pendiente | `1.21.0` (padre `0.3.0`) | `v0.3.0` prevista |
+| **It2** | CU-02, CU-05, CU-07, CU-10, CU-15, CU-19 | 23/11/2026 | 27/11/2026 | 30/11/2026 | `1.13.0` (padre `0.2.0`) | `v0.2.0` publicada (PR #79); el tag `v.0.1.1` no sigue el formato |
+| **It3** | CU-03, CU-04, CU-08, CU-11, CU-14, CU-16, CU-20, CU-21 | 30/11/2026 | 04/12/2026 | Pendiente | `1.21.0` al cierre; inicio `1.14.0` (padre `0.3.0`) | `v0.3.0` prevista |
 | **ItN** | Cierre, integración y despliegue | 07/12/2026 | 09/12/2026 | Pendiente | `1.21.0` (padre `1.0.0`) | `v1.0.0` prevista |
 
 Notas:

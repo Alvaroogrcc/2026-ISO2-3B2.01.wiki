@@ -28,7 +28,6 @@ Notas:
 - El **08/12/2026** es festivo; por eso ItN ocupa el 07 y el 09/12/2026.
 - El fin real de It1 es el **21/11/2026** (cierre de código); el tag `v0.1.0` se publicó el **23/11/2026**.
 - It2 se cerró el **30/11/2026**. Las fechas de It3 e ItN se mantienen como previsión hasta que se cierren sus casos de uso.
-- No se elimina la agenda relativa anterior (días 5, 15, 20, 25 y 27); esta tabla la traduce al calendario real.
 
 ## Versiones
 

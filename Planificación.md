@@ -51,9 +51,8 @@ Reglas:
 
 - Se aplica **Semantic Versioning**.
 - Cada caso de uso que modifique un módulo sube **+1 versión menor (MINOR)** de ese módulo.
-- Las versiones son **simples**: no se usa `-SNAPSHOT` en ningún `pom`.
 - El `pom` padre representa la versión del producto y sube una MINOR al cerrar cada iteración/release.
-- En cada release, el `pom` padre y los módulos quedan con la versión publicada, sin `-SNAPSHOT`.
+- En cada release, el `pom` padre y los módulos quedan con la versión publicada,.
 - El detalle del reparto de versiones por CU está en la decisión **D-004** de [`DECISIONS.md`](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md).
 
 

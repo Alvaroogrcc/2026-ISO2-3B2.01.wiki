@@ -9,3 +9,8 @@
 | [Calidad](Calidad) | ISO/IEC 25010, requisitos comprobables y umbrales de calidad |
 | [Decisiones](Decisiones) | Enlace a nuestro [DECISIONS.md](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md) |
 | [Autoevaluación y experiencia](Autoevaluación-y-experiencia) | Obligatoria según el enunciado, una por persona |
+
+## Enlaces repositorios trabajo de Teoría 2
+- [Testing-P1](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P1)
+- [Testing-P2](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P2)
+- [Testing-P3](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P3)

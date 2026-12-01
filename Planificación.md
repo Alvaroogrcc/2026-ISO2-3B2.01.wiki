@@ -4,7 +4,6 @@
 | --- | --- | --- |
 | Agente (OpenCode + Copilot) | 0 € ~60€ | Ya disponible |
 | Visual Paradigm | 15$/mes/persona ~90€ | Licencias |
-||||
 
 ## Fechas clave
 

@@ -56,7 +56,7 @@ Reglas:
 - El detalle del reparto de versiones por CU está en la decisión **D-004** de [`DECISIONS.md`](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md).
 
 
-# Planificaciones
+# Planificaciones (Trabajo Teórico)
 ## Planificación Con Agentes - Con Calidad (La que vamos a usar)
 ### Casos de uso
 > Esto es una copia de la pestaña issues, lo hemos duplicado para mantenerlo y poder pasarla al word de la entrega

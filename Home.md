@@ -11,7 +11,7 @@
 | [Autoevaluación y experiencia](Autoevaluación-y-experiencia) | Obligatoria según el enunciado, una por persona |
 
 ## Enlace planificación trabajo de Teoría 1
-(Planificación Teoría)[https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/wiki/Planificaci%C3%B3n/#planificaciones-trabajo-te%C3%B3rico]
+[Planificación Teoría](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/wiki/Planificaci%C3%B3n/#planificaciones-trabajo-te%C3%B3rico)
 
 ## Enlaces repositorios trabajo de Teoría 2
 - [Testing-P1](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P1)

@@ -21,8 +21,6 @@
 | **It3** | CU-03, CU-04, CU-08, CU-11, CU-14, CU-16, CU-20, CU-21 | 30/11/2026 | 04/12/2026 | Pendiente | `1.21.0` al cierre; inicio `1.14.0` (padre `0.3.0`) | `v0.3.0` prevista |
 | **ItN** | Cierre, integración y despliegue | 07/12/2026 | 09/12/2026 | Pendiente | `1.21.0` (padre `1.0.0`) | `v1.0.0` prevista |
 
-Notas:
-
 - **It0** no aparece porque no tiene casos de uso; se cerró con la decisión D-003 el 20/11/2026.
 - El **08/12/2026** es festivo; por eso ItN ocupa el 07 y el 09/12/2026.
 - El fin real de It1 es el **21/11/2026** (cierre de código); el tag `v0.1.0` se publicó el **23/11/2026**.
@@ -45,15 +43,11 @@ Notas:
 | `servidor` | `1.0.0` | `1.7.0` | `1.13.0` | `1.21.0` | `1.21.0` |
 | `cliente` | `1.0.0` | `1.7.0` | `1.13.0` | `1.21.0` | `1.21.0` |
 
-Reglas:
-
 - Se aplica **Semantic Versioning**.
 - Cada caso de uso que modifique un módulo sube **+1 versión menor (MINOR)** de ese módulo.
-- Las versiones son **simples**: no se usa `-SNAPSHOT` en ningún `pom`.
 - El `pom` padre representa la versión del producto y sube una MINOR al cerrar cada iteración/release.
-- En cada release, el `pom` padre y los módulos quedan con la versión publicada, sin `-SNAPSHOT`.
+- En cada release, el `pom` padre y los módulos quedan con la versión publicada.
 - El detalle del reparto de versiones por CU está en la decisión **D-004** de [`DECISIONS.md`](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md).
-
 
 # Planificaciones (Trabajo Teórico)
 ## Planificación Con Agentes - Con Calidad (La que vamos a usar)

@@ -16,7 +16,8 @@
 
 
 ## Enlaces repositorios trabajo de Teoría 2
+| Problema / Repo | Implementación | Diseño casos de prueba | Implementación JUnit |
 | :--- | :--- | :--- | :--- |
 | [Testing-P1](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P1) | Juan Victor | Alvaro Marcelino | Abraham Raul |
 | [Testing-P2](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P2) | Alvaro Marcelino | Abraham Raul | Juan Victor |
-| [Testing-P3](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P3) | Abraham Raul | Juan Victor | Alvaro 
+| [Testing-P3](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P3) | Abraham Raul | Juan Victor | Alvaro Marcelino |

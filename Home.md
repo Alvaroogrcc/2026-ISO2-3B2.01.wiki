@@ -13,12 +13,10 @@
 ## Enlace planificación trabajo de Teoría 1
 [Planificación Teoría](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/wiki/Planificaci%C3%B3n/#planificaciones-trabajo-te%C3%B3rico)
 | | Implementación | Diseño casos de prueba | Implementacion Junit |
-| :--- | :--- | :--- | :--- |
-| **1** | Juan Victor | Alvaro Marcelino | Abraham Raul |
-| **2** | Alvaro Marcelino | Abraham Raul | Juan Victor |
-| **3** | Abraham Raul | Juan Victor | Alvaro Marcelino |
+
 
 ## Enlaces repositorios trabajo de Teoría 2
-- [Testing-P1](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P1)
-- [Testing-P2](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P2)
-- [Testing-P3](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P3)
+| :--- | :--- | :--- | :--- |
+| [Testing-P1](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P1) | Juan Victor | Alvaro Marcelino | Abraham Raul |
+| [Testing-P2](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P2) | Alvaro Marcelino | Abraham Raul | Juan Victor |
+| [Testing-P3](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P3) | Abraham Raul | Juan Victor | Alvaro 

@@ -1,7 +1,5 @@
 Enlace a nuestro [DECISIONS.md](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md).
 
-> Última actualización: 30/11/2026.
-
 ## Registro de decisiones
 
 Todas las decisiones se documentan en el archivo [`DECISIONS.md`](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md) del repositorio. Aquí se resume el índice:

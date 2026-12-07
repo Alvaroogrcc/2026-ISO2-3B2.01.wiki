@@ -1,5 +1,3 @@
-## Índice
-
 | Página | Qué va dentro |
 | --- | --- |
 | [Equipo y roles](Equipo-y-roles) | Quién es quién y quién coordina |

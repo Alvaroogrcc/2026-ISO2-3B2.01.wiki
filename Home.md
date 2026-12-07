@@ -12,7 +12,6 @@
 
 ## Enlace planificación trabajo de Teoría 1
 [Planificación Teoría](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/wiki/Planificaci%C3%B3n/#planificaciones-trabajo-te%C3%B3rico)
-| | Implementación | Diseño casos de prueba | Implementacion Junit |
 
 
 ## Enlaces repositorios trabajo de Teoría 2

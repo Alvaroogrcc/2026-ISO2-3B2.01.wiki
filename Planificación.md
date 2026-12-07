@@ -18,13 +18,13 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | **It1** | CU-01, CU-06, CU-09, CU-12, CU-13, CU-17, CU-18 | 09/11/2026 | 20/11/2026 | 21/11/2026 | `1.7.0` (padre `0.1.0`) | `v0.1.0` (tag 23/11/2026) `v.0.1.1` |
 | **It2** | CU-02, CU-05, CU-07, CU-10, CU-15, CU-19 | 23/11/2026 | 27/11/2026 | 30/11/2026 | `1.13.0` (padre `0.2.0`) | `v0.2.0` publicada (PR #79); el tag |
-| **It3** | CU-03, CU-04, CU-08, CU-11, CU-14, CU-16, CU-20, CU-21 | 30/11/2026 | 04/12/2026 | Pendiente | `1.21.0` al cierre; inicio `1.14.0` (padre `0.3.0`) | `v0.3.0` prevista |
+| **It3** | CU-03, CU-04, CU-08, CU-11, CU-14, CU-16, CU-20, CU-21 | 30/11/2026 | 04/12/2026 | 07/12/2026 | `1.21.0` (padre `0.3.0`) | [v0.3.0](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v0.3.0) (07/12/2026) |
 | **ItN** | Cierre, integración y despliegue | 07/12/2026 | 09/12/2026 | Pendiente | `1.21.0` (padre `1.0.0`) | `v1.0.0` prevista |
 
 - **It0** no aparece porque no tiene casos de uso; se cerró con la decisión D-003 el 20/11/2026.
 - El **08/12/2026** es festivo; por eso ItN ocupa el 07 y el 09/12/2026.
 - El fin real de It1 es el **21/11/2026** (cierre de código); el tag `v0.1.0` se publicó el **23/11/2026**.
-- It2 se cerró el **30/11/2026**. Las fechas de It3 e ItN se mantienen como previsión hasta que se cierren sus casos de uso.
+- It2 se cerró el **30/11/2026** e It3 el **07/12/2026**. Las fechas de ItN se mantienen como previsión hasta que se cierren sus casos de uso.
 
 ## Versiones
 
@@ -32,7 +32,7 @@
 | --- | --- | --- |
 | **v0.1.0** | 23/11/2026 | It1: 7 CU prioritarios. La release publicada conserva `0.1.0-SNAPSHOT` en el padre y `1.0.0-SNAPSHOT` en los módulos; se corrige a versiones simples desde la siguiente release. |
 | **v0.2.0** | 30/11/2026 | It2: 6 CU altos. Padre `0.2.0`; módulos `1.13.0`. |
-| **v0.3.0** | Prevista 04/12/2026 | It3: 8 CU medios/bajos. Padre `0.3.0`; módulos `1.21.0`. |
+| [**v0.3.0**](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v0.3.0) | 07/12/2026 | It3: 8 CU medios/bajos. Padre `0.3.0`; módulos `1.21.0`. |
 | **v1.0.0** | Prevista 15/12/2026 | ItN: cierre, integración y despliegue. Padre `1.0.0`; módulos `1.21.0`. |
 
 ### Versiones por componente e iteración

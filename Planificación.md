@@ -10,45 +10,47 @@
 | Hito | Fecha |
 | --- | --- |
 | 1-Planificación completa | 13/11/2026 |
-| 2-Entrega final | 15/12/2026 |
+| 3-Entrega final | 15/12/2026 |
 
 ## Planificación por iteración
 
 | Iteración | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release |
 | --- | --- | --- | --- | --- | --- | --- |
-| **It1** | CU-01, CU-06, CU-09, CU-12, CU-13, CU-17, CU-18 | 09/11/2026 | 20/11/2026 | 21/11/2026 | `1.7.0` (padre `0.1.0`) | `v0.1.0` (tag 23/11/2026) `v.0.1.1` |
-| **It2** | CU-02, CU-05, CU-07, CU-10, CU-15, CU-19 | 23/11/2026 | 27/11/2026 | 30/11/2026 | `1.13.0` (padre `0.2.0`) | `v0.2.0` publicada (PR #79); el tag |
+| **It1** | CU-01, CU-06, CU-09, CU-12, CU-13, CU-17, CU-18 | 09/11/2026 | 20/11/2026 | 21/11/2026 | `1.7.0` (padre `0.1.0`) | [v0.1.0](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v0.1.0) (tag 23/11/2026) · [v.0.1.1](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v.0.1.1) |
+**It2** | CU-02, CU-05, CU-07, CU-10, CU-15, CU-19 | 23/11/2026 | 27/11/2026 | 30/11/2026 | `1.13.0` (padre `0.2.0`) | [v0.2.0](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v0.2.0) publicada (PR #79) |
 | **It3** | CU-03, CU-04, CU-08, CU-11, CU-14, CU-16, CU-20, CU-21 | 30/11/2026 | 04/12/2026 | 07/12/2026 | `1.21.0` (padre `0.3.0`) | [v0.3.0](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v0.3.0) (07/12/2026) |
-| **ItN** | Cierre, integración y despliegue | 07/12/2026 | 09/12/2026 | Pendiente | `1.21.0` (padre `1.0.0`) | `v1.0.0` prevista |
+| **ItN** | Cierre, integración y despliegue | 07/12/2026 | 09/12/2026 | Pendiente | `1.22.0` (padre `1.0.0`) | [v1.0.0](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v1.0.0) prevista |Plan·DeepSeek V4.1 Flash 1017OpenCode Go·low
 
 - **It0** no aparece porque no tiene casos de uso; se cerró con la decisión D-003 el 20/11/2026.
 - El **08/12/2026** es festivo; por eso ItN ocupa el 07 y el 09/12/2026.
 - El fin real de It1 es el **21/11/2026** (cierre de código); el tag `v0.1.0` se publicó el **23/11/2026**.
 - It2 se cerró el **30/11/2026** e It3 el **07/12/2026**. Las fechas de ItN se mantienen como previsión hasta que se cierren sus casos de uso.
+- El **hotfix v0.3.1** no es una iteración: corrige interfaz, tablas, roles y estructura. En `main` usa `0.3.1` / `1.22.0`; en `develop` mantiene `0.3.1-SNAPSHOT` / `1.22.0-SNAPSHOT`.
 
 ## Versiones
 
 | Versión | Fecha | Cambios |
 | --- | --- | --- |
-| **v0.1.0** | 23/11/2026 | It1: 7 CU prioritarios. La release publicada conserva `0.1.0-SNAPSHOT` en el padre y `1.0.0-SNAPSHOT` en los módulos; se corrige a versiones simples desde la siguiente release. |
-| **v0.2.0** | 30/11/2026 | It2: 6 CU altos. Padre `0.2.0`; módulos `1.13.0`. |
+| [**v0.1.0**](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v0.1.0) | 23/11/2026 | It1: 7 CU prioritarios. La release publicada conserva `0.1.0-SNAPSHOT` en el padre y `1.0.0-SNAPSHOT` en los módulos; se corrige a versiones simples desde la siguiente release. |
+| [**v0.2.0**](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v0.2.0) | 30/11/2026 | It2: 6 CU altos. Padre `0.2.0`; módulos `1.13.0`. |
 | [**v0.3.0**](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v0.3.0) | 07/12/2026 | It3: 8 CU medios/bajos. Padre `0.3.0`; módulos `1.21.0`. |
-| **v1.0.0** | Prevista 15/12/2026 | ItN: cierre, integración y despliegue. Padre `1.0.0`; módulos `1.21.0`. |
+| [**v0.3.1**](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v0.3.1) | 08/12/2026 | Hotfix: login por rol, tablas, CU-01/CU-13/CU-18 y reorganización del árbol. `main`: padre `0.3.1`, módulos `1.22.0`. `develop`: `0.3.1-SNAPSHOT`, `1.22.0-SNAPSHOT`. |
+| [**v1.0.0**](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/releases/tag/v1.0.0) | Prevista 15/12/2026 | ItN: cierre, integración y despliegue. Padre `1.0.0`; módulos `1.22.0`. |
 
 ### Versiones por componente e iteración
 
-| Componente | It0 | It1 | It2 | It3 | ItN |
-| --- | --- | --- | --- | --- | --- |
-| `radiodiagnostico` (padre) | `0.1.0` | `0.1.0` | `0.2.0` | `0.3.0` | `1.0.0` |
-| `servidor` | `1.0.0` | `1.7.0` | `1.13.0` | `1.21.0` | `1.21.0` |
-| `cliente` | `1.0.0` | `1.7.0` | `1.13.0` | `1.21.0` | `1.21.0` |
+| Componente | It0 | It1 | It2 | It3 | Hotfix v0.3.1 | ItN |
+| --- | --- | --- | --- | --- | --- | --- |
+| `radiodiagnostico` (padre) | `0.1.0` | `0.1.0` | `0.2.0` | `0.3.0` | `0.3.1` | `1.0.0` |
+| `servidor` | `1.0.0` | `1.7.0` | `1.13.0` | `1.21.0` | `1.22.0` | `1.22.0` |
+| `cliente` | `1.0.0` | `1.7.0` | `1.13.0` | `1.21.0` | `1.22.0` | `1.22.0` |
 
 - Se aplica **Semantic Versioning**.
 - Cada caso de uso que modifique un módulo sube **+1 versión menor (MINOR)** de ese módulo.
 - El `pom` padre representa la versión del producto y sube una MINOR al cerrar cada iteración/release.
 - En cada release, el `pom` padre y los módulos quedan con la versión publicada.
-- El detalle del reparto de versiones por CU está en la decisión **D-004** de [`DECISIONS.md`](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md).
-
+- En `develop`, las versiones del hotfix llevan sufijo `-SNAPSHOT` (`0.3.1-SNAPSHOT` / `1.22.0-SNAPSHOT`); en `main` se publican sin sufijo.
+- El detalle del reparto de versiones por CU está en las decisiones **D-004, D-006 y D-007** de [`DECISIONS.md`](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md).
 # Planificaciones (Trabajo Teórico)
 ## Planificación Con Agentes - Con Calidad (La que vamos a usar)
 ### Casos de uso

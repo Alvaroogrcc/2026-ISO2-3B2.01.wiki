@@ -3,6 +3,7 @@
 | [Equipo y roles](Equipo-y-roles) | Quién es quién y quién coordina |
 | [Actas de reuniones](Actas-de-reuniones) | Una por reunión, con decisiones y compromisos |
 | [Requisitos y casos de uso](Requisitos-y-casos-de-uso) | RF, actores, casos de uso y diagramas |
+| [Diagramas de casos de uso](Diagramas-de-casos-de-uso) | Un diagrama por CU (UC-01 … UC-21) |
 | [Planificación](Planificación) | Fases, iteraciones, costes, fechas y versiones |
 | [Calidad](Calidad) | ISO/IEC 25010, requisitos comprobables y umbrales de calidad |
 | [Decisiones](Decisiones) | Enlace a nuestro [DECISIONS.md](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/blob/develop/DECISIONS.md) |

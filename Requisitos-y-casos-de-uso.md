@@ -57,3 +57,9 @@
 | RP-08 | Proceso | Calidad del software | Se deberán identificar y derivar requisitos funcionales y no funcionales siguiendo ISO/IEC 25010, aplicando el enfoque Quality by Design y considerando el refactoring como parte del mantenimiento de la calidad. | — |
 
 > RP: Restricción de proyecto
+
+## Diagramas de casos de uso
+
+Los diagramas individuales de cada caso de uso (UC-01 … UC-21) están reunidos en la página [Diagramas de casos de uso](Diagramas-de-casos-de-uso).
+
+Las imágenes viven en el repositorio, en [`docs/diagramas/casos-de-uso`](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/tree/develop/docs/diagramas/casos-de-uso), con el convenio `UC-NN.png`.

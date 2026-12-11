@@ -51,7 +51,7 @@ De este proyecto sinceramente y personalemente me llevo un gran aprendizaje en c
 ## Álvaro García Cámara
 
 ### Aportaciones
-Durante este proyecto he sido el responsable de mantener las comunicaciones entre el equipo de desarrollo y el cliente (profesorado), comunicando nuestras inquietudes hacia lo que teníamos que implementar y las necesidades del programa. Además de ser el organizador, ir revisando todos los pasos realizados y organizar reuniones con el equipo. Además de esos he cumplido con las implementaciones de caso de uso que han sido designadas a mi y a mi equipo.
+Durante este proyecto he sido el responsable de mantener las comunicaciones entre el equipo de desarrollo y el cliente (profesorado), comunicando nuestras inquietudes hacia lo que teníamos que implementar y las necesidades del programa. Además de ser el organizador, ir revisando todos los cambios realizados y organizar reuniones con el equipo. Si alguien proponia cambios de estructura o de funcionalidad, la recogía y lo ponía en común con el equipo.Además de esos he cumplido con las implementaciones de caso de uso que han sido designadas a mi y a mi equipo.
 
 
 ### Dificultades y aprendizajes

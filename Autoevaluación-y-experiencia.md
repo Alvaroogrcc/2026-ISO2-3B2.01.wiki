@@ -89,11 +89,11 @@ Por otro lado, junto con mi compañero Juan, he preparado la estructura del apar
 
 Lo que más me ha costado ha sido organizar la planificación, ya que no bastaba con asignar fechas, sino que había que repartir bien los tiempos según la dificultad e importancia de cada caso de uso. Especialmente, la incorporación de las tareas de calidad nos obligó a modificar bastante la planificación inicial y ajustar los tiempos para que todo cuadrase.
 También me resultó complicado preparar las tablas de *Each-One* y *Pairwise*, ya que había que comprobar que estuvieran todos los datos y combinaciones correctamente. Esta parte la trabajé especialmente con Juan.
-En cuanto a lo que he aprendido, la verdad es que me llevo bastantes conocimientos de este proyecto. Sobre todo, he aprendido cómo se organiza y se desarrolla realmente un trabajo de estas características, desde la planificación hasta la implementación y las pruebas. También he aprendido mucho sobre GitHub, especialmente sobre el uso de ramas, las *pull requests*, la revisión de cambios y cómo organizar el trabajo para que todos podamos trabajar de forma coordinada. Había bastantes cosas de GitHub que antes no conocía y que he podido aprender y utilizar durante el proyecto.
+En cuanto a lo que he aprendido, la verdad es que me llevo bastantes conocimientos de este proyecto. Sobre todo, he aprendido cómo se organiza y se desarrolla realmente un trabajo de estas características, desde la planificación hasta la implementación y las pruebas. También he aprendido mucho sobre GitHub, especialmente sobre el uso de ramas, las *pull requests*, la revisión de cambios y cómo organizar el trabajo. Había bastantes cosas de GitHub que antes no conocía y que he podido aprender y utilizar durante el proyecto.
 
 ### Valoración del trabajo en equipo
 
-Trabajar con mi equipo me ha resultado muy cómodo. Desde el principio nos hemos entendido bastante bien y ha habido buena comunicación entre todos. Siempre hemos intentado comentar lo que tenía que hacer cada uno, resolver las dudas que iban surgiendo y avisarnos cuando realizábamos cambios o subíamos nuevas versiones al repositorio. También hemos llevado bastante bien el tema de las *pull requests*, revisando los cambios antes de incorporarlos y comunicándonos cuando había algo que comentar.
+Trabajar con mi equipo me ha resultado muy cómodo. Desde el principio nos hemos entendido bastante bien y ha habido buena comunicación entre todos. Siempre hemos intentado comentar lo que tenía que hacer cada uno, resolver las dudas que iban surgiendo y avisarnos cuando realizábamos cambios o subíamos nuevas versiones al repositorio. 
 
 ### Autoevaluación (nota)
 

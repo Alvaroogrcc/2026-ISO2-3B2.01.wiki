@@ -46,3 +46,18 @@ De este proyecto sinceramente y personalemente me llevo un gran aprendizaje en c
 -
 
 ### Autoevaluación (nota)
+
+## Álvaro García Cámara
+
+### Aportaciones
+Durante este proyecto he sido el responsable de mantener las comunicaciones entre el equipo de desarrollo y el cliente (profesorado), comunicando nuestras inquietudes hacia lo que teníamos que implementar y las necesidades del programa. Además de ser el organizador, ir revisando todos los pasos realizados y organizar reuniones con el equipo. Además de esos he cumplido con las implementaciones de caso de uso que han sido designadas a mi y a mi equipo.
+
+
+### Dificultades y aprendizajes
+Lo mas costos fue poder cuadrar, al principio, las reuniones y la forma de trabajar, así como la realización de la planificación debido a festivos y a días no laborales. Lo que más he aprendido es como es necesario segmentar el trabajo, apoyarnos en el equipo y mantener un flujo de trabajo unificado y limpio.
+
+### Valoración del trabajo en equipo
+El trabajo en el equipo fue cómodo y cercano, siempre que necesite ayuda la obtuve de algún compañero; las comunicaciones fueron cómodas y claras y siempre con respeto, si alguien cambiaba algo se comunicaba con el equipo y se revisaba.
+
+### Autoevaluación (nota)
+Me pongo un **8 sobre 10**. Si que fui el coordinador del trabajo pero me reservo esos puntos ya que no supe bien en ciertos momentos liderar al equipo y poder hacer que el trabajo saliera mejor de lo que ha salido. Además de eso, podríamos haber mantenido la planificación pero al final se nos ha echado el tiempo encima y al final hemos tenido algún conflicto resueltos con */hotfix*.

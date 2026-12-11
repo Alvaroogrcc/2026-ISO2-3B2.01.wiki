@@ -32,6 +32,7 @@ Trabajar con el equipo ha sido muy cómodo. La comunicación por Teams fue buena
 ### Autoevaluación (nota)
 
 Me pongo un **9,0 sobre 10**. Creo que he cumplido bien con mis casos de uso y con mi papel manteniendo el repositorio limpio, el *build* en verde y todo documentado. Me guardo ese punto porque sé que podríamos haber anticipado mejor la integración final para evitar algunos conflictos de *merge*, y porque metí la pata con un par de *tags* que luego me tocó rehacer.
+
 ---
 ## Raúl Arroyo Cañadas
 

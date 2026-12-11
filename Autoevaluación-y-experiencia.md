@@ -76,3 +76,25 @@ El trabajo en equipo fue sencillo, comunicativo y didáctico, ya que como he men
 
 ### Autoevaluación (nota)
 De nota yo me doy un 8 sobre 10, estos puntos me los reservo ya que al ser el responsable de IA, algunas cosas se me pudieron pasar o no revisarlas lo suficiente, además de un pequeño problema con la interfaz gráfica que tuvo que ser cambiada.
+
+---
+## Víctor Bravo
+
+### Aportaciones
+
+Durante el proyecto me he encargado principalmente de la elaboración de mis casos de uso correspondientes, tanto de la parte del cliente como de la parte del servidor. Además, he participado en la organización y planificación del trabajo, encargándome de preparar una planificación inicial y posteriormente comentarla con mis compañeros para ver qué les parecía y qué aspectos podíamos mejorar. A partir de ahí, fuimos ajustándola y reestructurándola entre todos, teniendo en cuenta la importancia de cada caso de uso, los tiempos necesarios y después tuvimos que reestructurarla para añadir el apartado de la calidad.
+Por otro lado, en la parte de pruebas me he encargado, junto con mi compañero Juan, de preparar una estructura para organizar todo el apartado de testing. Esto incluía los casos de prueba, las tablas de *Pairwise*, *Each-One* y las tablas de verdad para el trabajo de teoría. La idea era dejar una estructura clara y común para que todos los compañeros pudiéramos seguir el mismo procedimiento y trabajar de forma organizada. También utilizamos esa misma estructura como referencia para realizar las pruebas de las prácticas, intentando que todo siguiera un mismo formato.
+
+### Dificultades y aprendizajes
+
+Una de las cosas que más me ha costado ha sido realizar correctamente la planificación del proyecto, ya que no consistía simplemente en poner una fecha de inicio y otra de finalización para cada tarea. Había que tener en cuenta qué casos de uso eran más importantes y necesitaban más tiempo, y después repartir correctamente el tiempo dentro de cada uno de ellos para que todas las tareas estuvieran bien organizadas y la planificación tuviera sentido. Aunque esta parte la fuimos decidiendo entre todos, si que lleve mas la organización de la planificación, sobre todo costo mas en la parte de añadir la calidad ya que teníamos una planificación ya puesta y tuvimos que modificarla bastante añadiendo mas tiempo para poder realizarlo todo.Otra dificultad fue preparar correctamente las tablas de *Each-One* y *Pairwise*, ya que había que incluir todos los datos necesarios y comprobar que no faltara ninguna combinación o información importante. Esta parte la trabajé especialmente con mi compañero Juan.
+En cuanto a lo que he aprendido, la verdad es que me llevo bastantes conocimientos de este proyecto. Sobre todo, he aprendido cómo se organiza y se desarrolla realmente un trabajo de estas características, desde la planificación hasta la implementación y las pruebas. También he aprendido mucho sobre GitHub, especialmente sobre el uso de ramas, las *pull requests*, la revisión de cambios y cómo organizar el trabajo para que todos podamos trabajar de forma coordinada. Había bastantes cosas de GitHub que antes no conocía y que he podido aprender y utilizar durante el proyecto.
+
+### Valoración del trabajo en equipo
+
+Trabajar con mi equipo me ha resultado muy cómodo. Desde el principio nos hemos entendido bastante bien y ha habido buena comunicación entre todos. Siempre hemos intentado comentar lo que tenía que hacer cada uno, resolver las dudas que iban surgiendo y avisarnos cuando realizábamos cambios o subíamos nuevas versiones al repositorio. También hemos llevado bastante bien el tema de las *pull requests*, revisando los cambios antes de incorporarlos y comunicándonos cuando había algo que comentar.
+
+### Autoevaluación (nota)
+
+Me pondría un 8,0 sobre 10. Ya que al principio costo un poco mas hacer la planificación, aunque si que es cierto que luego lo supimos resolver bien, además en la parte de la realización de los casos de uso si que me llevo mas tiempo porque tuve que aprender bien a usar todas las herramientas nuevas del GitHub que nunca había utilizado y eso me retraso un poco.  
+

@@ -65,14 +65,14 @@ Me pongo un **8 sobre 10**. Si que fui el coordinador del trabajo pero me reserv
 
 ---
 ## Juan Zopeque Ginés
-##Aportaciones
+### Aportaciones
 Durante el desarrollo del proyecto fui el encargado de IA, todo el uso de IA fue luego revisado por mi. Además contribuí en el desarrollo de varios de casos de uso y funcionalidades del proyecto en colaboración del equipo. También me ocupe de realizar la implementación y la documentación de la refactorización de todos los test de los casos de uso para adaptarlos de una manera más cercana a lo que se pedía en este proyecto. También trabaje y aporte en poner en marcha y actualizar distintas partes del repositorio.
 
-##Dificultades y aprendizaje
+### Dificultades y aprendizaje
 Durante el desarrollo del proyecto, sobre todo al inicio me vi algo superado por lo nuevo del entorno y la introducción de nuevas estructuras y metodología por primera vez usadas, es verdad que la adaptación fue gradual conforme avanzaba el proyecto hasta llegar a poder manejarme y entender dichas estructuras. Como aprendizaje me llevo sobre todo la necesidad del trabajo en equipo en nuestro día a día ya que es imposible que alguien consiga llevar todo y sacarlo adelante, además de una experiencia de desarrollo de un proyecto en un entorno aproximado en lo que nos espera en nuestro futuro día a día.
 
-##Valoración del trabajo en equipo
+### Valoración del trabajo en equipo
 El trabajo en equipo fue sencillo, comunicativo y didáctico, ya que como he mencionado en las dificultades al principio me costo adaptarme al entorno, y mis compañeros ayudaron bastante a que esa adaptación se produjese de la forma más temprana posible. Además dentro del desarrollo, todo se llevo a cabo de forma respetuosa y cada cambio o idea era notificada y puesta en común entre todos, nadie decidía por si solo.
 
-##Autoevaluación (nota)
+### Autoevaluación (nota)
 De nota yo me doy un 8 sobre 10, estos puntos me los reservo ya que al ser el responsable de IA, algunas cosas se me pudieron pasar o no revisarlas lo suficiente, además de un pequeño problema con la interfaz gráfica que tuvo que ser cambiada.

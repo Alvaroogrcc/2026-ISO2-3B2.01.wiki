@@ -32,3 +32,17 @@ Trabajar con el equipo ha sido muy cómodo. La comunicación por Teams fue buena
 ### Autoevaluación (nota)
 
 Me pongo un **9,0 sobre 10**. Creo que he cumplido bien con mis casos de uso y con mi papel manteniendo el repositorio limpio, el *build* en verde y todo documentado. Me guardo ese punto porque sé que podríamos haber anticipado mejor la integración final para evitar algunos conflictos de *merge*, y porque metí la pata con un par de *tags* que luego me tocó rehacer.
+
+## Raúl Arroyo Cañadas
+
+### Aportaciones
+Me he encargado principalmente de mantener el repositorio actualizado al día, que todo estuviera claro y ordenado (archivos en su sitio, documentos bien localizados), darle una mejor vista al repositorio de primera mano, que quede todo mas limpio y "bonito". He trabajado en la estructura, me he encargado de mantener un control de calidad correcto a lo largo de todo el proyecto, supervisando todos los cambios y PR que se lanzaban. 
+
+### Dificultades y aprendizajes
+Al principio fue complicado el echo de mantener todo al día, eran muchas partes que dificultaban esta tarea. Cambiabamos una cosa y había que referenciarla en la wiki, mantener actualizada la estructura, etc. También, como me encargaba de subir las actas al repo, tuve dificultades a la hora de crear los resumenes, ya que no pude realizarlos automáticamente desde teams, por lo que me tuve que buscar otras formas de hacerlo, que basicamente fue sacar la trascripción y analizarla (acompañado de la IA), para sacar toda la información importante y cambios que habíamos hecho.
+De este proyecto sinceramente y personalemente me llevo un gran aprendizaje en cuanto a como se estructura un proyecto y el ciclo de vida, como hay que mantener todo activo y cuidado, que esté todo al día, y tener bien claro la estructura del proyecto. También, como mantener un proyecto con buena calidad en cuanto a software, hacer buenos test que de verdad nos aseguren cobertura y requisitos minimos, que cumplan la función que se pide, y que con trabajo y constancia se puede hacer un buen proyecto, ya que por culpa de no cumplir bien estas espectativas, hemos sufrido a veces problemas en cuanto a cosas que no habíamos subido
+
+### Valoración del trabajo en equipo
+-
+
+### Autoevaluación (nota)

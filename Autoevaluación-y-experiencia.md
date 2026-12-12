@@ -101,3 +101,20 @@ Trabajar con mi equipo me ha resultado muy cómodo. Desde el principio nos hemos
 
 Me pondría un 8,0 sobre 10. Ya que al principio costo un poco mas hacer la planificación, aunque si que es cierto que luego lo supimos resolver bien, además en la parte de la realización de los casos de uso si que me llevo mas tiempo porque tuve que aprender bien a usar todas las herramientas nuevas del GitHub que nunca había utilizado y eso me retraso un poco.  
 
+---
+## Marcelino Izquierdo
+
+### Aportaciones
+Mi rol en el proyecto fue el de analista de requisitos y casos de uso, por lo que fue la parte en la que estuve más presente. Me encargué de revisar y corregir los casos de uso. También participé en la planificación, donde me sentí cómodo desde el principio.
+Además, me ocupé de organizar algunas reuniones con el grupo, intentando que todos estuviéramos coordinados. Hacia el final del proyecto colaboré con los diagramas de secuencia, que al principio se me complicaron bastante pero que al final conseguí sacar adelante, y ayudé al grupo en lo que pude con los conocimientos de GitHub que iba adquiriendo.
+
+### Dificultades y aprendizajes
+Mi experiencia con GitHub ha sido de menos a más. Partía prácticamente de cero: lo había usado en otra asignatura, pero nada del otro mundo, sin apenas hacer commits ni push. Al principio me costó bastante, sobre todo con las pull requests y con el flujo de ramas de Git Flow. Cuando me daban problemas me bloqueaba y tenía que recurrir a la IA o preguntar a mis compañeros para resolverlos. Por eso, mi participación en los commits es menor que la del resto, y es algo que reconozco: en el historial se ve que no soy el protagonista del desarrollo.
+En cuanto a los diagramas de secuencia, la mayor dificultad la tuve con algunos casos de uso concretos, en particular el 5, el 15 y el 21, que me costaron más de lo esperado. Tuve que rehacerlos y consultar temario de la asignatura de ISO I, pero finalmente los terminé.
+De este proyecto me llevo un gran aprendizaje. He aprendido a moverme mejor en GitHub, cómo funciona el trabajo en equipo con ramas, commits y pull requests. También he aprendido a planificar y organizar el trabajo de un equipo. Soy consciente de que todavía me queda mucho por aprender, pero me voy con una base mucho más sólida que la que tenía al empezar.
+
+### Valoración del trabajo en equipo
+La valoración del trabajo en equipo es muy positiva. Algunos compañeros tenían bastante más experiencia con GitHub que yo, y en todo momento me ayudaron y me aconsejaron cuando lo necesitaba, lo cual ha sido clave para mi aprendizaje y para poder aportar más de lo que habría podido solo. Por mi parte, intenté devolver esa ayuda organizando reuniones, apoyando en otras tareas y manteniendo la comunicación dentro del grupo, de forma que todos pudiéramos avanzar juntos y nadie se quedara atrás.
+
+### Autoevaluación (nota)
+Siendo sincero y realista, me pongo un 7 sobre 10. Mi participación técnica en el repositorio ha sido menor que la del resto, y eso se refleja en el número de commits. Sin embargo, he cumplido con mi rol de análisis de requisitos y casos de uso, he sacado adelante los diagramas de secuencia pese a las dificultades, he ayudado en la organización y la coordinación del equipo, y he mejorado respecto al punto de partida. Por eso, en general, considero que mi trabajo ha sido correcto y que he aportado de la forma en que he podido.

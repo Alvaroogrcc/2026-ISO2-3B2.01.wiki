@@ -102,7 +102,7 @@ Trabajar con mi equipo me ha resultado muy cómodo. Desde el principio nos hemos
 Me pondría un 8,0 sobre 10. Ya que al principio costo un poco mas hacer la planificación, aunque si que es cierto que luego lo supimos resolver bien, además en la parte de la realización de los casos de uso si que me llevo mas tiempo porque tuve que aprender bien a usar todas las herramientas nuevas del GitHub que nunca había utilizado y eso me retraso un poco.  
 
 ---
-## Marcelino Izquierdo
+## Marcelino Izquierdo Molina
 
 ### Aportaciones
 Mi rol en el proyecto fue el de analista de requisitos y casos de uso, por lo que fue la parte en la que estuve más presente. Me encargué de revisar y corregir los casos de uso. También participé en la planificación, donde me sentí cómodo desde el principio.

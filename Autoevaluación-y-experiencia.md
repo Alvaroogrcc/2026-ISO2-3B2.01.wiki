@@ -41,13 +41,15 @@ Me he encargado principalmente de mantener el repositorio actualizado al día, q
 
 ### Dificultades y aprendizajes
 Al principio fue complicado el echo de mantener todo al día, eran muchas partes que dificultaban esta tarea. Cambiabamos una cosa y había que referenciarla en la wiki, mantener actualizada la estructura, etc. También, como me encargaba de subir las actas al repo, tuve dificultades a la hora de crear los resumenes, ya que no pude realizarlos automáticamente desde teams, por lo que me tuve que buscar otras formas de hacerlo, que basicamente fue sacar la trascripción y analizarla (acompañado de la IA), para sacar toda la información importante y cambios que habíamos hecho.
-De este proyecto sinceramente y personalemente me llevo un gran aprendizaje en cuanto a como se estructura un proyecto y el ciclo de vida, como hay que mantener todo activo y cuidado, que esté todo al día, y tener bien claro la estructura del proyecto. También, como mantener un proyecto con buena calidad en cuanto a software, hacer buenos test que de verdad nos aseguren cobertura y requisitos minimos, que cumplan la función que se pide, y que con trabajo y constancia se puede hacer un buen proyecto, ya que por culpa de no cumplir bien estas espectativas, hemos sufrido a veces problemas en cuanto a cosas que no habíamos subido
+De este proyecto personalemente me llevo un gran aprendizaje en cuanto a como se estructura un proyecto y el ciclo de vida que tiene, como hay que mantener todo activo y cuidado, que esté todo al día, y tener bien claro la estructura del proyecto. También, como mantener un proyecto con buena calidad en cuanto a software, hacer buenos test que de verdad nos aseguren cobertura y requisitos minimos, que cumplan la función que se pide, y que con trabajo y constancia se puede hacer un buen proyecto, lo cual lo hemos podido comprobar con cada uno de los problemas que nos han ido surgiendo a lo largo del proyecto, todos ellos relacionados con no tener una buena organización.
 
 ### Valoración del trabajo en equipo
--
+Puesto que somos todos amigos y nos conocemos, ha sido bastante bueno, ya no solo por el hecho de tener la suficiente confianza entre nosotros, sino porque en todo momento se ha respetado y valorado todo tipo de cuestiones o inquietudes que pudiésemos tener cada uno, y nos hemos apoyado en equipo para lograr sacar el proyecto adelante y que todos aprendiésemos a hacer todo.
 
 ### Autoevaluación (nota)
----
+Siendo sinceros y realistas, me pongo un 8 sobre 10, ya que hubo momentos en el proyecto donde prioricé hacer otras tareas o cuestiones y pasé por alto el tema de control de calidad, de lo cual yo era el responsable, y al final eso pudo provocar algunos problemas en el proyecto, que se resolvieron, pero pudieron haber sido evitado. Aún así, en general, considero
+
+
 ## Álvaro García Cámara
 
 ### Aportaciones

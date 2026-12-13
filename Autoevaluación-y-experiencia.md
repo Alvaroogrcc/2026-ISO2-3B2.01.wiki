@@ -49,7 +49,7 @@ Puesto que somos todos amigos y nos conocemos, ha sido bastante bueno, ya no sol
 ### Autoevaluación (nota)
 Siendo sinceros y realistas, me pongo un 8 sobre 10, ya que hubo momentos en el proyecto donde prioricé hacer otras tareas o cuestiones y pasé por alto el tema de control de calidad, de lo cual yo era el responsable, y al final eso pudo provocar algunos problemas en el proyecto, que se resolvieron, pero pudieron haber sido evitado. Aún así, en general, considero
 
-
+---
 ## Álvaro García Cámara
 
 ### Aportaciones

@@ -13,9 +13,11 @@
 [Planificación Teoría](https://github.com/Alvaroogrcc/2026-ISO2-3B2.01/wiki/Planificaci%C3%B3n/#planificaciones-trabajo-te%C3%B3rico)
 
 
-## Enlaces repositorios trabajo de Teoría 2
-| Problema / Repo | Implementación | Diseño casos de prueba | Implementación JUnit |
-| :--- | :--- | :--- | :--- |
-| [Testing-P1](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P1) | Juan Victor | Alvaro Marcelino | Abraham Raul |
-| [Testing-P2](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P2) | Alvaro Marcelino | Abraham Raul | Juan Victor |
-| [Testing-P3](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P3) | Abraham Raul | Juan Victor | Alvaro Marcelino |
+## Parte Testing
+
+Trabajo de Teoría 2. Los resultados de Surefire y JaCoCo de cada proyecto están en la wiki de su repositorio.
+| Problema / Repo | Implementación | Diseño casos de prueba | Implementación JUnit | Wiki de resultados |
+| :--- | :--- | :--- | :--- | :--- |
+| [Testing-P1](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P1) | Juan Victor | Alvaro Marcelino | Abraham Raul | [Wiki P1](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P1/wiki) |
+| [Testing-P2](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P2) | Alvaro Marcelino | Abraham Raul | Juan Victor | [Wiki P2](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P2/wiki) |
+| [Testing-P3](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P3) | Abraham Raul | Juan Victor | Alvaro Marcelino | [Wiki P3](https://github.com/Alvaroogrcc/ISO2-2026-B2.01-Testing-P3/wiki) |
